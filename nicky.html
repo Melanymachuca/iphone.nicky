@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>iPhones Nicky</title>
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<!-- 🌌 FONDO ANIMADO -->
+<div class="fondo">
+  <img src="https://pngimg.com/uploads/iphone_14/iphone_14_PNG21.png" class="iphone i1">
+  <img src="https://pngimg.com/uploads/iphone_14/iphone_14_PNG21.png" class="iphone i2">
+  <img src="https://pngimg.com/uploads/iphone_14/iphone_14_PNG21.png" class="iphone i3">
+</div>
+
+<!-- MENU -->
+<nav class="menu">
+  <a href="#inicio">Inicio</a>
+  <a href="#quienes">Quienes somos</a>
+  <a href="#catalogo">Catálogo</a>
+  <a href="#contacto">Contacto</a>
+</nav>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+  <h1>iPhones Nicky</h1>
+  <p>Tu tienda de iPhones premium</p>
+
+  <button onclick="abrirWhatsApp()">WhatsApp</button>
+  <a href="https://instagram.com" target="_blank">Instagram</a>
+</section>
+
+<!-- QUIENES SOMOS -->
+<section id="quienes" class="info">
+  <h2>Quienes somos</h2>
+  <p>Vendemos iPhones originales, nuevos y usados con garantía.</p>
+</section>
+
+<!-- CATALOGO -->
+<section id="catalogo">
+  <h2>Catálogo</h2>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>iPhone 13</h3>
+      <p>USD 500</p>
+      <button onclick="abrirWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <h3>iPhone 14</h3>
+      <p>USD 650</p>
+      <button onclick="abrirWhatsApp()">Comprar</button>
+    </div>
+
+    <div class="card">
+      <h3>iPhone 15</h3>
+      <p>USD 850</p>
+      <button onclick="abrirWhatsApp()">Comprar</button>
+    </div>
+
+  </div>
+</section>
+
+<!-- CONTACTO -->
+<section id="contacto">
+  <h2>Contacto</h2>
+
+  <form>
+    <input type="text" placeholder="Nombre">
+    <input type="text" placeholder="Apellido">
+    <textarea placeholder="Mensaje"></textarea>
+    <button type="button" onclick="abrirWhatsApp()">Enviar</button>
+  </form>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
